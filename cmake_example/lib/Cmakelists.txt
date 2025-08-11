@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.30)
+project(example)
+
+include(CTest)
+
+
+include_directories(inc)
+add_library(helloworld STATIC
+    src/helloworld.c
+)

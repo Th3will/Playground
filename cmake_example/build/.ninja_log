@@ -1,0 +1,7 @@
+# ninja log v6
+42	185	7753813395532646	CMakeFiles/example.dir/hi.c.obj	e0f377da118dadff
+36	322	7753813395473085	lib/CMakeFiles/helloworld.dir/src/helloworld.c.obj	ac88635a8b110e24
+323	705	7753813398343309	lib/libhelloworld.a	ca9b328d815cfbc9
+705	934	7753813402158685	example.exe	78bc1b1dfe92b00a
+38	184	7753817579046746	CMakeFiles/idek.dir/testlib/main.c.obj	ed919ebfeb63f6af
+185	330	7753817580512519	idek.exe	992c0f68a9ca77ab

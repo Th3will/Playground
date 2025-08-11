@@ -1,0 +1,19 @@
+Start testing: Jul 09 15:50 Pacific Daylight Time
+----------------------------------------------------------
+1/1 Testing: NAME
+1/1 Test: NAME
+Command: "C:/Users/Will/Documents/Misc/Cmake/build/example.exe" "COMMAND" "/example.exe"
+Directory: C:/Users/Will/Documents/Misc/Cmake
+"NAME" start time: Jul 09 15:50 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+hello world
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NAME" end time: Jul 09 15:50 Pacific Daylight Time
+"NAME" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 09 15:50 Pacific Daylight Time
